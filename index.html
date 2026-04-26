@@ -63,6 +63,8 @@ html,body{width:100%;height:100%;overflow:hidden;background:#04020e;}
   animation:tw 5s ease-in-out infinite alternate;
 }
 @keyframes tw{0%{opacity:.65;}100%{opacity:1;}}
+@keyframes fi{from{opacity:0;}to{opacity:1;}}
+@keyframes fiu{from{opacity:0;transform:translateY(24px);}to{opacity:1;transform:translateY(0);}}
 .nebula{position:absolute;border-radius:50%;filter:blur(90px);pointer-events:none;}
 .nb1{width:520px;height:420px;top:-120px;left:-120px;background:rgba(80,0,170,0.22);}
 .nb2{width:430px;height:360px;bottom:-90px;right:-90px;background:rgba(55,0,145,0.18);}
@@ -105,8 +107,6 @@ canvas#pts{position:fixed;inset:0;z-index:1;pointer-events:none;}
   margin-bottom:34px;
   animation:fi .8s ease .7s both;
 }
-@keyframes fi{from{opacity:0;}to{opacity:1;}}
-@keyframes fiu{from{opacity:0;transform:translateY(24px);}to{opacity:1;transform:translateY(0);}}
 
 .home-btns{
   display:flex;flex-direction:column;gap:16px;
@@ -166,7 +166,6 @@ canvas#pts{position:fixed;inset:0;z-index:1;pointer-events:none;}
   backdrop-filter:blur(10px);transition:border-color .3s,background .3s;
 }
 .cc:hover{border-color:rgba(140,75,255,.42);background:rgba(28,8,62,.8);}
-.ig{width:33px;height:33px;flex-shrink:0;border-radius:7px;background:linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);display:flex;align-items:center;justify-content:center;font-size:.95rem;box-shadow:0 0 9px rgba(130,50,180,.38);}
 .cc-info{flex:1;}
 .cc-role{font-family:'Cinzel',serif;font-size:.48rem;letter-spacing:3px;color:rgba(155,110,255,.48);margin-bottom:2px;text-transform:uppercase;}
 .cc-handle{font-family:'Cinzel Decorative',serif;font-size:.78rem;color:rgba(198,155,255,.88);letter-spacing:.4px;}
@@ -294,7 +293,7 @@ canvas#pts{position:fixed;inset:0;z-index:1;pointer-events:none;}
           <div class="hb-shine"></div>
           <div class="hb-left">
             <span class="hb-name">BEGINNING</span>
-            <span class="hb-sub">Volume I · The Reincarnation Arc</span>
+            <span class="hb-sub">Reincarnation</span>
           </div>
           <span class="hb-arr">›</span>
         </div>
@@ -329,7 +328,6 @@ canvas#pts{position:fixed;inset:0;z-index:1;pointer-events:none;}
       <div class="ct-hdr">The Creators</div>
 
       <a href="https://instagram.com/i_am_denji69" target="_blank" class="cc">
-        <div class="ig">📸</div>
         <div class="cc-info">
           <div class="cc-role">Director &amp; Creator</div>
           <div class="cc-handle">@i_am_denji69</div>
@@ -338,7 +336,6 @@ canvas#pts{position:fixed;inset:0;z-index:1;pointer-events:none;}
       </a>
 
       <a href="https://instagram.com/nft_editz_tamil" target="_blank" class="cc">
-        <div class="ig">📸</div>
         <div class="cc-info">
           <div class="cc-role">Writer &amp; Producer</div>
           <div class="cc-handle">@nft_editz_tamil</div>
@@ -347,7 +344,6 @@ canvas#pts{position:fixed;inset:0;z-index:1;pointer-events:none;}
       </a>
 
       <a href="https://instagram.com/sharan_in_" target="_blank" class="cc">
-        <div class="ig">📸</div>
         <div class="cc-info">
           <div class="cc-role">Animator &amp; Web Creator</div>
           <div class="cc-handle">@sharan_in_</div>
@@ -384,27 +380,6 @@ canvas#pts{position:fixed;inset:0;z-index:1;pointer-events:none;}
             <span class="cm">A Simple Life, A Final Breath</span>
           </div>
           <div class="cr">READ ›</div>
-        </div>
-      </button>
-
-      <button class="cb lk" disabled>
-        <div class="ci">
-          <div class="c-left"><span class="cn">Chapter II</span><span class="cm">Coming Soon</span></div>
-          <div class="cr">🔒</div>
-        </div>
-      </button>
-
-      <button class="cb lk" disabled>
-        <div class="ci">
-          <div class="c-left"><span class="cn">Chapter III</span><span class="cm">Coming Soon</span></div>
-          <div class="cr">🔒</div>
-        </div>
-      </button>
-
-      <button class="cb lk" disabled>
-        <div class="ci">
-          <div class="c-left"><span class="cn">Chapter IV</span><span class="cm">Coming Soon</span></div>
-          <div class="cr">🔒</div>
         </div>
       </button>
 
